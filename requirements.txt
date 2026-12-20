@@ -1,0 +1,5 @@
+flet==1.1.4
+flet-desktop==1.1.4
+desktop-notifier>=6.0
+anthropic>=2.23
+pytest>=8

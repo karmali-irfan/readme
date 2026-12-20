@@ -1,0 +1,52 @@
+{
+  "finance": [
+    {"id": "fin-compound", "title": "Compound interest works on time", "body": "Interest earns interest. Starting to save early often matters more than the amount you start with.", "read": "1 min"},
+    {"id": "fin-rule72", "title": "The rule of 72", "body": "Divide 72 by a yearly growth rate to estimate how many years money takes to double. At 6% a year, that is about 12 years.", "read": "1 min"},
+    {"id": "fin-inflation", "title": "Inflation quietly shrinks cash", "body": "When prices rise, the same money buys less. Cash that earns nothing loses value every year that inflation runs above zero.", "read": "1 min"},
+    {"id": "fin-diversify", "title": "Diversification spreads risk", "body": "Owning many different investments means one bad result hurts less. It lowers risk without needing to predict winners.", "read": "1 min"},
+    {"id": "fin-index", "title": "An index fund holds a whole market", "body": "Instead of picking stocks, an index fund owns everything in an index, such as the S&P 500, usually with low fees.", "read": "1 min"},
+    {"id": "fin-rates", "title": "Central banks set the price of money", "body": "Raising interest rates tends to cool borrowing and spending. Cutting them tends to encourage both.", "read": "1 min"},
+    {"id": "fin-bond", "title": "A bond is a loan you make", "body": "Governments and companies borrow from investors, pay interest along the way, then repay the full amount at the end.", "read": "1 min"},
+    {"id": "fin-emergency", "title": "An emergency fund comes first", "body": "Many planners suggest keeping a few months of expenses in cash before investing, so a surprise bill never forces a sale.", "read": "1 min"}
+  ],
+  "politics": [
+    {"id": "pol-unsc", "title": "The UN Security Council has 5 permanent members", "body": "China, France, Russia, the UK and the US each hold a veto. Ten more seats rotate every two years.", "read": "1 min"},
+    {"id": "pol-un193", "title": "The United Nations has 193 member states", "body": "Every member gets one vote in the General Assembly, whatever its size or population.", "read": "1 min"},
+    {"id": "pol-nato", "title": "NATO was founded in 1949", "body": "Its Article 5 says an armed attack on one member is treated as an attack on all of them.", "read": "1 min"},
+    {"id": "pol-g20", "title": "The G20 is more than 20 countries", "body": "It brings together 19 countries plus the European Union and, since 2023, the African Union.", "read": "1 min"},
+    {"id": "pol-powers", "title": "Separation of powers", "body": "Many democracies split power between a legislature that makes laws, an executive that runs them and courts that judge them.", "read": "1 min"},
+    {"id": "pol-westphalia", "title": "The Peace of Westphalia, 1648", "body": "These treaties ended the Thirty Years' War and are often cited as the start of the modern idea of state sovereignty.", "read": "1 min"},
+    {"id": "pol-wto", "title": "The WTO referees world trade", "body": "Founded in 1995 to replace the GATT, the World Trade Organization sets trade rules and settles disputes between members.", "read": "1 min"},
+    {"id": "pol-veto", "title": "Why a veto matters", "body": "In the Security Council, a single 'no' from a permanent member blocks a resolution, even if every other member votes yes.", "read": "1 min"}
+  ],
+  "biotech": [
+    {"id": "bio-crispr", "title": "CRISPR edits DNA like find-and-replace", "body": "A guide RNA leads the Cas9 protein to an exact spot in the genome, where it cuts so a gene can be changed.", "read": "2 min"},
+    {"id": "bio-mrna", "title": "mRNA vaccines send instructions", "body": "They give cells a temporary recipe for a harmless protein, which trains the immune system to recognise the real threat.", "read": "1 min"},
+    {"id": "bio-genome", "title": "Your genome has about 3 billion letters", "body": "The Human Genome Project published an essentially complete map of human DNA in 2003.", "read": "1 min"},
+    {"id": "bio-pcr", "title": "PCR makes millions of copies of DNA", "body": "The polymerase chain reaction, invented by Kary Mullis in 1983, copies a stretch of DNA over and over so it can be studied.", "read": "1 min"},
+    {"id": "bio-insulin", "title": "Insulin was an early biotech medicine", "body": "Since 1982, human insulin has been produced by genetically engineered bacteria instead of being taken from animals.", "read": "1 min"},
+    {"id": "bio-stem", "title": "Stem cells can become other cells", "body": "They can divide and turn into specialised cells such as blood, muscle or nerve cells, which is why they matter for medicine.", "read": "1 min"},
+    {"id": "bio-antibody", "title": "Monoclonal antibodies are lab-made", "body": "Each is built to latch onto one specific molecule, and they are used against some cancers and autoimmune diseases.", "read": "1 min"},
+    {"id": "bio-penicillin", "title": "Penicillin was found by accident", "body": "In 1928 Alexander Fleming noticed that a mould had killed the bacteria around it, leading to the first antibiotic.", "read": "1 min"}
+  ],
+  "art": [
+    {"id": "art-press", "title": "The printing press changed who could read", "body": "Gutenberg's movable type, around 1440, made books cheap enough to spread ideas across Europe.", "read": "1 min"},
+    {"id": "art-perspective", "title": "Perspective was an invention", "body": "In early 15th-century Florence, Brunelleschi showed how to draw depth with lines that meet at a vanishing point.", "read": "1 min"},
+    {"id": "art-bauhaus", "title": "The Bauhaus joined art and industry", "body": "This German school, open from 1919 to 1933, shaped modern design with simple forms built for everyday use.", "read": "1 min"},
+    {"id": "art-web", "title": "The World Wide Web started in 1989", "body": "Tim Berners-Lee proposed it at CERN as a way for researchers to share documents through links.", "read": "1 min"},
+    {"id": "art-photo", "title": "Photography was announced in 1839", "body": "The daguerreotype process was presented to the public in Paris that year, and painting was never quite the same.", "read": "1 min"},
+    {"id": "art-transistor", "title": "The transistor arrived in 1947", "body": "Built at Bell Labs, this tiny switch is the building block of every computer chip today.", "read": "1 min"},
+    {"id": "art-impression", "title": "Impressionism got its name from an insult", "body": "A critic mocked Monet's painting 'Impression, Sunrise', and the artists kept the label.", "read": "1 min"},
+    {"id": "art-flight", "title": "The first powered flight lasted 12 seconds", "body": "The Wright brothers flew at Kitty Hawk in December 1903, opening the age of aviation.", "read": "1 min"}
+  ],
+  "general": [
+    {"id": "gen-sunlight", "title": "Sunlight is about 8 minutes old", "body": "Light takes roughly 8 minutes 20 seconds to travel from the Sun to Earth.", "read": "30 sec"},
+    {"id": "gen-octopus", "title": "An octopus has three hearts", "body": "Two pump blood through the gills and one pumps it around the rest of the body.", "read": "30 sec"},
+    {"id": "gen-ice", "title": "Ice floats because water expands", "body": "Water takes up about 9% more space when it freezes, so ice is lighter than the water around it.", "read": "30 sec"},
+    {"id": "gen-banana", "title": "Bananas are berries, strawberries are not", "body": "Botanically, a berry grows from a single flower with one ovary, which bananas do and strawberries don't.", "read": "30 sec"},
+    {"id": "gen-venus", "title": "A day on Venus is longer than its year", "body": "Venus takes about 243 Earth days to spin once, but only about 225 to go around the Sun.", "read": "30 sec"},
+    {"id": "gen-sharks", "title": "Sharks are older than trees", "body": "Sharks appear in the fossil record more than 400 million years ago, before the first trees.", "read": "30 sec"},
+    {"id": "gen-wall", "title": "The Great Wall isn't visible from space by eye", "body": "Astronauts say it is far too narrow to pick out with the naked eye from orbit.", "read": "30 sec"},
+    {"id": "gen-sleep", "title": "Sleep helps you remember", "body": "While you sleep, the brain replays and strengthens what you learned during the day.", "read": "30 sec"}
+  ]
+}

@@ -1,0 +1,21 @@
+[project]
+name = "remind-me"
+version = "1.0.0"
+description = "Remind me: daily reminders on finance, world politics, bio-tech, art and innovation, and everything else."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",
+    "anthropic>=2.23",
+    # System notifications on computers. Phones (sys_platform android/ios) skip it.
+    "desktop-notifier>=6.0; sys_platform == 'darwin' or sys_platform == 'win32' or sys_platform == 'linux'",
+]
+
+[tool.flet]
+org = "com.remindme"
+product = "Remind me"
+company = "Remind me"
+copyright = "Copyright (C) 2026 Remind me"
+
+[tool.flet.app]
+path = "."
+exclude = ["tests", ".pytest_cache"]
